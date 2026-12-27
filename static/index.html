@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Factory Risk Check</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand-mark" aria-hidden="true">FR</span>
+      <div>
+        <strong>Factory Risk Check</strong>
+        <span>Asset inventory and advisory overview</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">OT security overview</p>
+        <h1>Which device needs attention first?</h1>
+        <p class="lead">See which factory devices may be affected by a known security advisory, and which ones to review first.</p>
+      </div>
+      <aside class="hero-note">
+        <strong>How to read the score</strong>
+        <span>severity × criticality × reachability × 2</span>
+        <small>A simplified project model, not an official standard. Maximum 100.</small>
+      </aside>
+    </section>
+
+    <div id="error" class="alert" role="alert" hidden></div>
+
+    <section class="cards" aria-label="Summary">
+      <article class="card">
+        <span class="card-label">Devices</span>
+        <strong id="asset-count">–</strong>
+        <small id="zone-count">Loading…</small>
+      </article>
+      <article class="card">
+        <span class="card-label">Possible matches</span>
+        <strong id="possible-count">–</strong>
+        <small>Need a human check</small>
+      </article>
+      <article class="card">
+        <span class="card-label">Confirmed matches</span>
+        <strong id="confirmed-count">–</strong>
+        <small>Checked by the team</small>
+      </article>
+      <article class="card">
+        <span class="card-label">Advisories loaded</span>
+        <strong id="advisory-count">–</strong>
+        <small>From the advisory CSV</small>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Top 10 risks</h2>
+          <p>Every match starts as <strong>possible</strong>. A person must confirm it.</p>
+        </div>
+        <div class="actions">
+          <label class="field" for="zone-filter">
+            Zone
+            <select id="zone-filter">
+              <option value="">All zones</option>
+            </select>
+          </label>
+          <a id="pdf-link" class="button secondary" href="/report.pdf">Download PDF</a>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Asset</th>
+              <th scope="col">Zone</th>
+              <th scope="col">Device</th>
+              <th scope="col">Possible vulnerability</th>
+              <th scope="col">Score</th>
+              <th scope="col">Action and due date</th>
+            </tr>
+          </thead>
+          <tbody id="risk-body">
+            <tr>
+              <td colspan="7" class="empty">Loading risks…</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footnote">
+      <p><strong>Matches are not facts yet.</strong> Different spelling and text-only version ranges can cause false matches. Check the advisory before maintenance work starts.</p>
+      <p>Sample data is fictional and uses only Company1 and Company2. Score model: severity (0–10) × criticality (1–5) × reachability (0.2–1.0) × 2.</p>
+    </footer>
+  </main>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

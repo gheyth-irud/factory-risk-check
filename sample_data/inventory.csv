@@ -1,0 +1,11 @@
+asset_id,device_type,vendor,product,model,firmware,zone,owner,criticality,reachability,maintenance_window
+SPS-014,PLC,Company1,Press Control 100,PC-100,2.8,Press Shop,Maintenance,5,0.4,2027-01-18
+SPS-015,PLC,Company1,Press Control 100,PC-100,2.8,Press Shop,Maintenance,3,0.4,2027-01-18
+HMI-003,HMI,Company1,Panel View 200,PV-200,4.1,Press Shop,Operations,4,0.8,2027-01-12
+HMI-004,HMI,Company2,Display Panel 500,DP-500,1.6,Assembly,Operations,3,0.8,2027-01-20
+ROB-002,Robot,Company1,Robot Arm 300,RA-300,3.2,Assembly,Maintenance,5,0.6,2027-01-15
+IPC-007,Industrial PC,Company1,Industrial PC 400,IPC-400,5.0,Control Room,IT/OT,2,1.0,2027-02-01
+IPC-008,Industrial PC,Company2,Edge Box 600,EB-600,1.2,Control Room,IT/OT,3,1.0,2027-02-01
+FLW-005,Sensor,Company2,Flow Meter 500,FM-500,1.0,Utilities,Maintenance,4,0.5,2027-01-25
+DRV-006,Drive,Company2,Motor Drive 700,MD-700,2.4,Packaging,Maintenance,4,0.6,2027-01-22
+CNV-009,Conveyor,Company1,Conveyor Controller 800,CC-800,1.1,Packaging,Operations,1,0.5,2027-02-10
